@@ -93,11 +93,7 @@ glu_reaction_list = [
         'sub': [('GLN_m', 'abcde')],
         'pro': [('GLU_m', 'abcde')],
     },
-  #  {
-  #      'id': 'GLNS_c',
-  #      'sub': [('GLU_c', 'abcde')],
-  #      'pro': [('GLN_c', 'abcde')],
-  #  },
+ 
     {
         'id': 'ASPTA_m',
         'sub': [('ASP_m', 'abcd'), ('AKG_m', 'efghi')],
