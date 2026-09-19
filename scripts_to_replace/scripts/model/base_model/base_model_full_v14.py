@@ -18,135 +18,21 @@ glycolysis_reaction_list = [
         'sub': [('DHAP_c', 'abc')],
         'pro': [('G3P_c', 'abc')],
         'reverse': True
-
-        # measured metabolite G3P_c
     },
     {
         'id': 'PYK_c',
         'sub': [('GAP_c', 'abc')],
         'pro': [('PYR_c', 'abc')],
     },
-    ## v10
-  #  {
-  #      'id': 'HEX_c',
-  #      'sub': [('GLC_c', 'abcdef')],
-  #      'pro': [('GLC6P_c', 'abcdef')],
-  #  },
-  #  {
-  #      'id': 'PGI_PFK_FBA', # 1. Lumped - 20251218
-  #      'sub': [('GLC6P_c', 'abcdef')],
-  #      'pro': [('DHAP_c', 'cba'), ('GAP_c', 'def')],
-  #      'reverse': True
-  #  },
-  #  {
-  #      'id': 'HEX_PGI_PFK_FBA_TPI_GAPD_PGK_PGM_ENO_PYK_c',
-  #      'sub': [('GLC_c', 'abcdef')],
-  #      'pro': [('PYR_c', 'cba'), ('PYR_c', 'def')],
-  #      'reverse': True
-  #
-  #   },
-  #      'reverse': True
-  # },
-  #  {
-  #      'id': 'TPI_c',
-  #      'sub': [('DHAP_c', 'abc')],
-  #      'pro': [('GAP_c', 'abc')],
-  #      'reverse': True
-  #  },
 
-
- #      v9: Combine as one.
- #   {
- #       'id': 'GAPD_PGK_c', # 2. 2025.12.18.
- #       'sub': [('GAP_c', 'abc')],
- #       'pro': [('3PG_c', 'abc')],
- #       'reverse': True
- #   },
- #   {
- #       'id': 'PGM_ENO_PYKc', # 3. 2025. 12. 18.
- #       'sub': [('3PG_c', 'abc')],
- #       'pro': [('PYR_c', 'abc')],
- #   },
-  #  {
-  #     'id': 'GAPD_PGK_PGM_ENO_PYKc', # 2. 2025.12.18.
-  #     'sub': [('GAP_c', 'abc')],
-  #     'pro': [('PYR_c', 'abc')],
-    #   'reverse': True
-  #  },
     {
         'id': 'LDH_c',
         'sub': [('PYR_c', 'abc')],
         'pro': [('LAC_c', 'abc')],
         'reverse': True
     },
- #   { # 2025. 12. 18. because no more PEP_c
- #       'id': 'PEPCK_c',
- #       'sub': [('OAC_c', 'abcd')],
- #       'pro': [('PEP_c', 'abc'), ('CO2', 'd')],
- #   },
-
-    # v11
-  #  {
-  #      'id': 'ACITL_c',
-  #      'sub': [('CIT_c', 'abcdef')],
-  #      'pro': [('OAC_c', 'dcba'), ('ACCOA_c', 'fe')],
-  #  },
-  #  {
-  #      'id': 'MDH_c',
-  #      'sub': [('MAL_c', 'abcd')],
-  #      'pro': [('OAC_c', 'abcd')],
-  #      'reverse': True
-  #  },
-  #  {
-  #      'id': 'ME2_c',
-  #      'sub': [('MAL_c', 'abcd')],
-  #      'pro': [('PYR_c', 'abc'), ('CO2', 'd')],
-  #  },
-  #  {
-  #      'id': 'LIPID_c',
-  #      'sub': [('ACCOA_c', 'ab')],
-  #      'pro': [('ACCOA_lipid', 'ab')],
-  #  },
-
-    ## Added. To check with the MSI data
-  #  {
-  #      'id': 'G3PDH_input',
-  #      'sub': [('G3P_c', 'abc')],
-  #      'pro': [('G3P_e', 'abc')],
-      #  'reverse': True
-  #  },
-  #  {
-  #      'id': 'G3PDH_c',
-  #      'sub': [('DHAP_c', 'abc')],
-  #      'pro': [('G3P_c', 'abc')],
-  #      'reverse': True
-        # measured metabolite G3P_c
-  #  },
+ #
 ]
-
-#ser_gly_reaction_list = [
-#    { # v9
-#        'id': 'PHGDH_PSAT_PSP_c',
-#        'sub': [('3PG_c', 'abc')],
-#        'pro': [('SER_c', 'abc')],
-#    },
-    #{ # 5. Remove
-    #    'id': 'SHMT_c',
-    #    'sub': [('SER_c', 'abc')],
-    #    'pro': [('GLY_c', 'ab'), ('1CTHF_c', 'c')],
-    #    'reverse': True
-    #},
- #   { #v9
-#        'id': 'SER_input',
-#        'sub': [('SER_e', 'abc')],
-#        'pro': [('SER_c', 'abc')],
-#    },
-  #  { # 6) remove
-  #      'id': 'GLY_input',
-  #      'sub': [('GLY_e', 'ab')],
-  #      'pro': [('GLY_c', 'ab')],
-  #  },
-#]
 
 tca_reaction_list = [
     {
@@ -218,17 +104,7 @@ glu_reaction_list = [
         'pro': [('OAC_m', 'abcd'), ('GLU_m', 'efghi')],
         'reverse': True
     },
- #   {
- #       'id': 'AS_c',
- #       'sub': [('ASP_c', 'abcd'), ('GLN_c', 'efghi')],
- #       'pro': [('ASN_c', 'abcd'), ('GLU_c', 'efghi')],
- #   },
- #   {
- #       'id': 'ASPTA_c',
- #       'sub': [('ASP_c', 'abcd'), ('AKG_c', 'efghi')],
- #       'pro': [('OAC_c', 'abcd'), ('GLU_c', 'efghi')],
- #       'reverse': True
- #   },
+
 ]
 
 ala_reaction_list = [
@@ -244,50 +120,6 @@ ala_reaction_list = [
         'reverse': True
     },
 ]
-
-#ppp_reaction_list = [
-#    {
-#        'id': 'G6PDH2R_PGL_GND_c',
-#        'sub': [('GLC6P_c', 'abcdef')],
-#        'pro': [('RUL5P_c', 'bcdef'), ('CO2', 'a')],
-#    },
-#    {
-#        'id': 'RPI_c',
-#        'sub': [('RUL5P_c', 'abcde')],
-#        'pro': [('RIB5P_c', 'abcde')],
-#        'reverse': True
-#    },
-#    {
-#        'id': 'RPE_c',
-#        'sub': [('RUL5P_c', 'abcde')],
-#        'pro': [('XYL5P_c', 'abcde')],
-#        'reverse': True
-#    },
-#    {
-#        'id': 'TKT1_c',
-#        'sub': [('XYL5P_c', 'abcde'), ('RIB5P_c', 'fghij')],
-#        'pro': [('GAP_c', 'cde'), ('SED7P_c', 'abfghij')],
-#        'reverse': True
-#    },
-#    {
-#        'id': 'TKT2_c',
-#        'sub': [('XYL5P_c', 'abcde'), ('E4P_c', 'fghi')],
-#        'pro': [('GAP_c', 'cde'), ('FRU6P_c', 'abfghi')],
-#        'reverse': True
-#    },
-#    {
-#        'id': 'TALA_c',
-#        'sub': [('SED7P_c', 'abcdefg'), ('GAP_c', 'hij')],
-#        'pro': [('FRU6P_c', 'abchij'), ('E4P_c', 'defg')],
-#        'reverse': True
-#    },
-    ## v10
-  # {
-  #      'id': 'Salvage_c',
-  #      'sub': [('RIB5P_stock', 'abcde')],
-  #      'pro': [('RIB5P_c', 'abcde')],
-  #  },
-#]
 
 
 # All exchange reaction related to mitochondria will be put here.
@@ -368,14 +200,10 @@ biomass_reaction_list = [
         'id': 'BIOMASS_REACTION',
         'sub': [
             ('ALA_c', '', 0.5360230145753),
-         #   ('ASN_c', '', 0.0544398374178039),
             ('ASP_c', '', 3.12819681162304),
             ('GLN_c', '', 0.862662039082123),
             ('GLU_c', '', 0.757970044047885),
-         #   ('SER_c', '', 0.167507192054781),
-         #   ('GLY_c', '', 0.62815197020543), # 2025. 12. 18, because no gly_c
-         #   ('RIB5P_c', '', 0.12),
-         #   ('ACCOA_lipid', '', 1.0)
+
             ],
         'pro': [('BIOMASS', '')],
     },
@@ -400,8 +228,8 @@ reaction_dict = {
 
 emu_excluded_metabolite_set = {
     'CO2', 'BIOMASS', 'GLC_e', 'GLN_e', 'ASP_e', 'ALA_e', 'LAC_e', 'ACCOA_lipid',
-    '1CTHF_c', 'RIB5P_stock', 'G3P_e', # 'GLY_e' removed. 2025. 12. 18, , 'SER_e' - v9,
-    'GLC_unlabelled_e',  # Added from infusion model,
+    '1CTHF_c', 'RIB5P_stock', 'G3P_e', #
+    'GLC_unlabelled_e',  # Added 
     'G3P_e'
     }
 
