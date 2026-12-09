@@ -1,6 +1,6 @@
 # Spatially resolved 13C metabolic flux analysis for adult _Drosophila_
 
-The goald of this pipeline is to perform 13C-metabolic flux analysis (MFA) using spatially-resolved mass-isotopomer distribution (MID) data obtained from Drosophila samples. Isotopic labeling patterns were simulated using the elementary metabolite unit (EMU) framework based on the atom transitions within a defined reaction network. The optimization problem is then formulated and the resulting solutions represent a set of metabolic fluxes that best fit the experimental MID data for each spatial pixel under the specified reaction network and constraints. This repository is based on the [MFA-Collaboration-2024](https://github.com/LocasaleLab/MFA-Collaboration-2024) framework. It contains modified scripts that adapt the original MFA workflow for spatially resolved datasets.
+The goal of this pipeline is to perform 13C-metabolic flux analysis (MFA) using spatially-resolved mass-isotopomer distribution (MID) data obtained from Drosophila samples. Isotopic labeling patterns were simulated using the elementary metabolite unit (EMU) framework based on the atom transitions within a defined reaction network. The optimization problem is then formulated and the resulting solutions represent a set of metabolic fluxes that best fit the experimental MID data for each spatial pixel under the specified reaction network and constraints. This repository is based on the [MFA-Collaboration-2024](https://github.com/LocasaleLab/MFA-Collaboration-2024) framework. It contains modified scripts that adapt the original MFA workflow for spatially resolved datasets.
 
 ## Requirements
 The pipeline was tested with Python 3.13 and the following packages:
@@ -49,7 +49,7 @@ git clone https://github.com/LocasaleLab/MFA-Collaboration-2024
 
 2. Clone this repository:
 ```bash
-git clone https://github.com/sunjjmoon/sr13CMFA
+git clone https://github.com/sunjjmoon/sr13CMFA_Fly
 ```
 3. Replace the original scripts in the `MFA-Collaboration-2024` directory with the modified scripts and folders provided in this repository at the following locations:
     * `scripts/src/experimental_data_analysis/`: 
@@ -71,7 +71,7 @@ python main.py
 ```bash
 python main.py flux_analysis fly_data --parallel_num 4
 ```
-Note: Using --parallel_num allows for concurrent processing of spatial spots. Adjust based on your available CPU cores (e.g., -parallel_num 19). Additional argument details can be found by running `python main.py --help` and in the original MFA-Collaboration-2024 repository.
+Note: Using --parallel_num allows for concurrent processing of spatial spots. Adjust based on your available CPU cores (e.g., --parallel_num 19). Additional argument details can be found by running `python main.py --help` and in the original MFA-Collaboration-2024 repository.
 
 ## Contributors
 * Sun Jin Moon ([@sunjjmoon](https://github.com/sunjjmoon))
