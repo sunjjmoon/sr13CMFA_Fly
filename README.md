@@ -29,7 +29,7 @@ The pipeline was tested with Python 3.13 and the following packages:
 
 
 ## Model
-`base_model_full_v14` is located in the `scripts/model` folder. This model  focuses on reactions in the TCA cycle. Glycolytic and pentose phosphate pathway reactions were simplified.
+`base_model_full_v14` is located in the `scripts/model` folder. This model focuses on reactions in the TCA cycle. Glycolytic and pentose phosphate pathway reactions were simplified.
 
 ## Data
 An example spatial MID dataset is included in the `scripts/data` folder for demonstration and testing purposes. Full datasets are not included in this repository.
@@ -53,7 +53,11 @@ git clone https://github.com/LocasaleLab/MFA-Collaboration-2024
 ```bash
 git clone https://github.com/sunjjmoon/sr13CMFA_Fly
 ```
-3. Replace the original scripts in the `MFA-Collaboration-2024` directory with the modified scripts and folders provided in this repository at the following locations:
+3. Copy the contents of the `scripts_to_replace/` folder of this repository into the `MFA-Collaboration-2024` folder, keeping the same folder structure and replacing files that already exist. For example, from the folder that contains both repositories:
+```bash
+cp -r sr13CMFA_Fly/scripts_to_replace/. MFA-Collaboration-2024/
+```
+   The files that are replaced or added are:
     * `scripts/src/experimental_data_analysis/`: 
       * `experimental_data_analysis_main.py`, `common_functions.py`, `config.py`, `inventory.py`, and the `model_data_combination/` folder, which contains `common_data_model_loader.py`, and `fly_data.py`
     * `scripts/data/`: 
