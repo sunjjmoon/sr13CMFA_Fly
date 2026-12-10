@@ -57,15 +57,16 @@ git clone https://github.com/sunjjmoon/sr13CMFA_Fly
 ```bash
 cp -r sr13CMFA_Fly/scripts_to_replace/. MFA-Collaboration-2024/
 ```
-   The files that are replaced or added are:
-    * `scripts/src/experimental_data_analysis/`: 
-      * `experimental_data_analysis_main.py`, `common_functions.py`, `config.py`, `inventory.py`, and the `model_data_combination/` folder, which contains `common_data_model_loader.py`, and `fly_data.py`
-    * `scripts/data/`: 
-      * `common_functions.py`, `config.py`, `dataset_inventory.py`, and the `fly_data/` folder, which contains `data_metabolite_to_standard_name_dict.py`, `fly_specific_data_parameters.py`, and `13C_labeling_data_fly.csv`
-    * `scripts/model`:
-      * `model_loader.py`, `model_metabolite_to_standard_name_dict.py`, and the `base_model/` folder, which contains `base_model_full_v14.py`
-    * `common_and_plotting_functions/`:
-      * `functions.py`
+The files that are replaced or added are:
+
+* `scripts/src/experimental_data_analysis/`: 
+  * `experimental_data_analysis_main.py`, `common_functions.py`, `config.py`, `inventory.py`, and the `model_data_combination/` folder, which contains `common_data_model_loader.py`, and `fly_data.py`
+* `scripts/data/`: 
+  * `common_functions.py`, `config.py`, `dataset_inventory.py`, and the `fly_data/` folder, which contains `data_metabolite_to_standard_name_dict.py`, `fly_specific_data_parameters.py`, and `13C_labeling_data_fly.csv`
+* `scripts/model`:
+  * `model_loader.py`, `model_metabolite_to_standard_name_dict.py`, and the `base_model/` folder, which contains `base_model_full_v14.py`
+* `common_and_plotting_functions/`:
+  * `functions.py`
 
 4. After switching to the source directory, add the repository to PYTHONPATH and run main.py:
 ```bash
