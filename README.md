@@ -2,6 +2,8 @@
 
 **Associated manuscript:** Moon, S.J., Huang, K., Blum, J.L.E., New, C., Park, Y., Chen, Y., Nishida, H., Pister, V., Nahid, M.A., Hu, Y., Tennessen, J., Fraenkel, E., Asara, J.M., Davidson, S.M., and Perrimon, N. (2026). Spatial isotope tracing maps compartmentalized nutrient use across the adult fruit fly. bioRxiv. https://doi.org/10.64898/2026.10.06.757091
 
+**Interactive atlas:** The spatial metabolic atlas described in the manuscript is available as a web portal at https://sunjjmoon.github.io/spatial-fly-metabolic-atlas/ (under construction); its source files are in [spatial-fly-metabolic-atlas](https://github.com/sunjjmoon/spatial-fly-metabolic-atlas). This repository contains only the code for the spatial <sup>13</sup>C-metabolic flux analysis.
+
 The goal of this repository is to perform <sup>13</sup>C-metabolic flux analysis (MFA) using spatially-resolved mass-isotopomer distribution (MID) data obtained from Drosophila samples. Isotopic labeling patterns were simulated using the elementary metabolite unit (EMU) framework based on the atom transitions within a defined reaction network. The optimization problem is then formulated and the resulting solutions represent a set of metabolic fluxes that best fit the experimental MID data for each spatial pixel under the specified reaction network and constraints. This repository is based on the [MFA-Collaboration-2024](https://github.com/LocasaleLab/MFA-Collaboration-2024) framework. It contains modified scripts that adapt the original MFA workflow for spatially resolved datasets.
 
 ## Requirements
